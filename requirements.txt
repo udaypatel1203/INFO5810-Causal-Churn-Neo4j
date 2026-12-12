@@ -1,0 +1,9 @@
+neo4j>=5.24.0
+pandas>=2.2.0
+numpy>=1.26.0
+scikit-learn>=1.5.0
+dowhy>=0.11.1
+networkx>=3.3
+matplotlib>=3.9.0
+python-dotenv>=1.0.1
+jupyter>=1.0.0
