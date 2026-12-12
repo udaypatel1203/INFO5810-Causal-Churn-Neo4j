@@ -70,3 +70,6 @@ git branch -M main
 git remote add origin https://github.com/<your-username>/INFO5810-Causal-Churn-Neo4j.git
 git push -u origin main
 ```
+## Demo Output
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/623082f0-579e-4c12-8342-6f85daeaea5d" />
+
